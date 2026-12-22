@@ -16,7 +16,7 @@ Four years across IT support, hardware and networks, and founder of [PC Builders
 | [IT Help Desk Ticket System](https://github.com/mahirmdmozumder/it-helpdesk-ticket-system) | C++17 ticketing with SLA tracking, a priority triage queue and CSV persistence. 112 test assertions, CI on Linux and Windows. |
 | [System Inventory Tool](https://github.com/mahirmdmozumder/system-inventory-tool) | Python CLI that audits a Windows machine and exports a report, JSON or a CSV row for fleet-wide asset audits. |
 | [High-Performance PC Build](https://github.com/mahirmdmozumder/high-performance-pc-system-build) | My own workstation, documented end to end: part selection, BIOS tuning, troubleshooting, thermal and stress validation. |
-| [Portfolio](https://github.com/mahirmdmozumder/portfolio) | Hand-built in vanilla HTML, CSS and JavaScript, with a WebGL2 particle DNA background of up to a million particles. |
+| [Portfolio](https://github.com/mahirmdmozumder/portfolio) | Built in vanilla HTML, CSS and JavaScript, with a WebGL2 particle DNA background of up to a million particles. |
 
 ## What I work with
 
